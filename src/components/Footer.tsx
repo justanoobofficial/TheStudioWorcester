@@ -156,7 +156,7 @@ export default function Footer() {
           </p>
           <p className="flex items-center gap-1.5">
             9 Trinity St, Worcester WR1 2PW ·{" "}
-            <span className="text-gold/80">Made with 🤍 in Worcester</span>
+            <span className="text-gold/80">Made by Justanoob Devs</span>
           </p>
         </div>
       </div>
