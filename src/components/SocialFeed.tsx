@@ -5,9 +5,9 @@ import Reveal from "./Reveal";
 
 export default function SocialFeed() {
   return (
-    <section id="journal" className="bg-ivory py-24 lg:py-32">
+    <section id="journal" className="bg-ivory py-24 lg:py-32 overflow-x-hidden w-full max-w-[100vw] box-border">
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
-        <Reveal className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end">
+        <Reveal className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-end w-auto max-w-full box-border overflow-x-hidden">
           <div>
             <p className="flex items-center gap-3 text-xs font-semibold tracking-[0.32em] text-clay uppercase">
               <span className="h-px w-10 bg-clay" />
@@ -21,11 +21,11 @@ export default function SocialFeed() {
             href={SITE.instagramUrl}
             target="_blank"
             rel="noreferrer"
-            className="group inline-flex items-center gap-3 rounded-full bg-linear-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] px-6 py-3.5 text-sm font-semibold tracking-[0.12em] text-white uppercase shadow-lg shadow-pink-500/25 transition-transform hover:-translate-y-0.5"
+            className="group inline-flex items-center gap-3 rounded-full bg-linear-to-tr from-[#f9ce34] via-[#ee2a7b] to-[#6228d7] px-4 py-3.5 sm:px-6 text-xs sm:text-sm font-semibold tracking-[0.12em] text-white uppercase shadow-lg shadow-pink-500/25 transition-transform hover:-translate-y-0.5 max-w-full w-auto box-border overflow-hidden"
           >
-            <InstagramIcon className="h-4 w-4" />
-            @{SITE.instagramHandle}
-            <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-bold">
+            <InstagramIcon className="h-4 w-4 shrink-0" />
+            <span className="min-w-0 truncate">@{SITE.instagramHandle}</span>
+            <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-bold shrink-0">
               {SITE.followers}
             </span>
           </a>
