@@ -69,7 +69,7 @@ export default function Navbar() {
             <span className="flex flex-col leading-none">
               <span
                 className={cn(
-                  "font-display text-2xl font-semibold tracking-wide transition-colors duration-500",
+                  "font-display text-xl sm:text-2xl font-semibold tracking-wide transition-colors duration-500",
                   scrolled || open ? "text-espresso" : "text-cream"
                 )}
               >
@@ -121,7 +121,7 @@ export default function Navbar() {
               target="_blank"
               rel="noreferrer"
               className={cn(
-                "rounded-full px-5 py-2.5 text-[13px] font-semibold tracking-[0.12em] uppercase transition-all duration-300",
+                "rounded-full px-3 py-2 sm:px-5 sm:py-2.5 text-[11px] sm:text-[13px] font-semibold tracking-[0.12em] uppercase transition-all duration-300",
                 scrolled || open
                   ? "bg-clay text-cream shadow-lg shadow-clay/25 hover:bg-clay-dark"
                   : "bg-cream text-espresso hover:bg-gold"

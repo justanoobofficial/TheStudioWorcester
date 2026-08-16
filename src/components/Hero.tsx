@@ -32,7 +32,7 @@ export default function Hero() {
 
           {/* Heading */}
           <h1
-            className="animate-fade-up mt-6 font-display text-6xl leading-[0.95] font-semibold text-cream sm:text-7xl lg:text-[6.5rem]"
+            className="animate-fade-up mt-6 font-display text-5xl leading-[0.95] font-semibold text-cream sm:text-7xl lg:text-[6.5rem]"
             style={{ animationDelay: "120ms" }}
           >
             Hair & beauty,
