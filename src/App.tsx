@@ -12,7 +12,7 @@ import MobileCTA from "./components/MobileCTA";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-cream">
+    <div className="min-h-screen w-full max-w-[100vw] overflow-x-hidden box-border bg-cream px-4 sm:px-0">
       <Navbar />
       <main>
         <Hero />
